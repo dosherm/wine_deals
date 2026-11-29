@@ -1,14 +1,14 @@
-Last Run: 2026-11-29 01:56 UTC
+Last Run: 2026-11-29 10:09 UTC
 ==================================================
 
 Sites Checked:
   WTSO: 1 match(es)
   Last Bottle: no matches
-  Wine Spies: no matches
+  Wine Spies: 1 match(es)
 
 Deals Notified (1):
-  [WTSO] Pine and Brown Napa Valley Cabernet Sauvignon 2024
-    $24.99 (0% off)
+  [Wine Spies] Cornell Vineyards2018 'Far Country' Estate Cabernet Sauvignon
+    $35.0 (65% off)
 
 Notification Status (ntfy.sh):
-  DELIVERED (HTTP 200): Pine and Brown Napa Valley Cabernet Sauvignon 2024
+  DELIVERED (HTTP 200): Cornell Vineyards2018 'Far Country' Estate Cabernet Sauvignon
