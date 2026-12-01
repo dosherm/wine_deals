@@ -1,14 +1,14 @@
-Last Run: 2026-11-30 02:54 UTC
+Last Run: 2026-12-01 03:43 UTC
 ==================================================
 
 Sites Checked:
   WTSO: no matches
-  Last Bottle: no matches
-  Wine Spies: 1 match(es)
+  Last Bottle: 1 match(es)
+  Wine Spies: no matches
 
 Deals Notified (1):
-  [Wine Spies] Cornell Vineyards2018 'Far Country' Estate Cabernet Sauvignon
-    $35.0 (65% off)
+  [Last Bottle] Innisfree Cabernet Sauvignon Napa Valley 2023
+    $19.0 (58% off)
 
 Notification Status (ntfy.sh):
-  DELIVERED (HTTP 200): Cornell Vineyards2018 'Far Country' Estate Cabernet Sauvignon
+  DELIVERED (HTTP 200): Innisfree Cabernet Sauvignon Napa Valley 2023
