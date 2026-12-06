@@ -1,14 +1,9 @@
-Last Run: 2026-12-06 02:39 UTC
+Last Run: 2026-12-06 21:10 UTC
 ==================================================
 
 Sites Checked:
-  WTSO: 1 match(es)
+  WTSO: no matches
   Last Bottle: no matches
   Wine Spies: no matches
 
-Deals Notified (1):
-  [WTSO] Terra Valentine Spring Mountain District Cabernet Sauvignon 2018
-    $29.99 (0% off)
-
-Notification Status (ntfy.sh):
-  DELIVERED (HTTP 200): Terra Valentine Spring Mountain District Cabernet Sauvignon 2018
+No new deals to notify.
