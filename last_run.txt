@@ -1,9 +1,17 @@
-Last Run: 2026-12-16 06:25 UTC
+Last Run: 2026-12-16 21:37 UTC
 ==================================================
 
 Sites Checked:
   WTSO: no matches
-  Last Bottle: no matches
-  Wine Spies: no matches
+  Last Bottle: 1 match(es)
+  Wine Spies: 1 match(es)
 
-No new deals to notify.
+Deals Notified (2):
+  [Wine Spies] Romeo Vineyards (Sempre Vive)2007 'Eugenia' Calistoga Cabernet Sauvignon
+    $35.0 (70% off)
+  [Last Bottle] Cornerstone Cellars Cabernet Sauvignon Benchlands Napa Valley 2022
+    $30.0 (68% off)
+
+Notification Status (ntfy.sh):
+  DELIVERED (HTTP 200): Romeo Vineyards (Sempre Vive)2007 'Eugenia' Calistoga Cabernet Sauvignon
+  DELIVERED (HTTP 200): Cornerstone Cellars Cabernet Sauvignon Benchlands Napa Valley 2022
