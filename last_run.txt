@@ -1,17 +1,20 @@
-Last Run: 2026-12-16 21:37 UTC
+Last Run: 2026-12-17 02:10 UTC
 ==================================================
 
 Sites Checked:
-  WTSO: no matches
+  WTSO: 1 match(es)
   Last Bottle: 1 match(es)
   Wine Spies: 1 match(es)
 
-Deals Notified (2):
+Deals Notified (3):
   [Wine Spies] Romeo Vineyards (Sempre Vive)2007 'Eugenia' Calistoga Cabernet Sauvignon
     $35.0 (70% off)
   [Last Bottle] Cornerstone Cellars Cabernet Sauvignon Benchlands Napa Valley 2022
     $30.0 (68% off)
+  [WTSO] 95 Pt. Super Tuscan Sangiovese Cantina Gentili Cinco 2025
+    $14.99 (0% off)
 
 Notification Status (ntfy.sh):
   DELIVERED (HTTP 200): Romeo Vineyards (Sempre Vive)2007 'Eugenia' Calistoga Cabernet Sauvignon
   DELIVERED (HTTP 200): Cornerstone Cellars Cabernet Sauvignon Benchlands Napa Valley 2022
+  DELIVERED (HTTP 200): 95 Pt. Super Tuscan Sangiovese Cantina Gentili Cinco 2025
