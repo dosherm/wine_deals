@@ -1,9 +1,14 @@
-Last Run: 2026-12-17 08:46 UTC
+Last Run: 2026-12-17 18:17 UTC
 ==================================================
 
 Sites Checked:
-  WTSO: 1 match(es)
+  WTSO: no matches
   Last Bottle: 1 match(es)
   Wine Spies: no matches
 
-No new deals to notify.
+Deals Notified (1):
+  [Last Bottle] On Q Cabernet Sauvignon Tempo Sonoma County 2023
+    $29.0 (68% off)
+
+Notification Status (ntfy.sh):
+  DELIVERED (HTTP 200): On Q Cabernet Sauvignon Tempo Sonoma County 2023
