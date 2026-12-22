@@ -1,14 +1,9 @@
-Last Run: 2026-12-22 03:13 UTC
+Last Run: 2026-12-22 19:51 UTC
 ==================================================
 
 Sites Checked:
   WTSO: no matches
   Last Bottle: no matches
-  Wine Spies: 1 match(es)
+  Wine Spies: no matches
 
-Deals Notified (1):
-  [Wine Spies] NILU2022 Chalk Hill Cabernet Sauvignon
-    $24.0 (60% off)
-
-Notification Status (ntfy.sh):
-  DELIVERED (HTTP 200): NILU2022 Chalk Hill Cabernet Sauvignon
+No new deals to notify.
