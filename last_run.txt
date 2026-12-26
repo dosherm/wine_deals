@@ -1,14 +1,9 @@
-Last Run: 2026-12-26 05:35 UTC
+Last Run: 2026-12-26 17:58 UTC
 ==================================================
 
 Sites Checked:
   WTSO: no matches
   Last Bottle: no matches
-  Wine Spies: 1 match(es)
+  Wine Spies: no matches
 
-Deals Notified (1):
-  [Wine Spies] Beau Vigne2023 'Cult 15th Anniversary' Napa Valley Cabernet Sauvignon
-    $35.0 (72% off)
-
-Notification Status (ntfy.sh):
-  DELIVERED (HTTP 200): Beau Vigne2023 'Cult 15th Anniversary' Napa Valley Cabernet Sauvignon
+No new deals to notify.
