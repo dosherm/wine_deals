@@ -1,14 +1,9 @@
-Last Run: 2026-12-29 20:41 UTC
+Last Run: 2026-12-30 01:49 UTC
 ==================================================
 
 Sites Checked:
-  WTSO: 1 match(es)
+  WTSO: no matches
   Last Bottle: no matches
   Wine Spies: no matches
 
-Deals Notified (1):
-  [WTSO] 93 Pt. Addendum by Fess Parker Skellenger Lane Rutherford Cabernet Sauvignon 2018
-    $36.99 (0% off)
-
-Notification Status (ntfy.sh):
-  DELIVERED (HTTP 200): 93 Pt. Addendum by Fess Parker Skellenger Lane Rutherford Cabernet Sauvignon 2018
+No new deals to notify.
